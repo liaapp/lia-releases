@@ -37,7 +37,7 @@ Official desktop companion app for [Lia Interpreter](https://liaapp.io) — AI-p
 ## Support
 
 - 🌐 Website: [liaapp.io](https://liaapp.io)
-- 📧 Support: support@liaapp.io
+- 📧 Support: contact@liaapp.io
 - 📖 Documentation: [docs.liaapp.io](https://docs.liaapp.io)
 
 ## License
